@@ -13,6 +13,6 @@ PowerClick does not collect, transmit or share any personal data. Everything the
 - **No accounts.** There is no sign-in and there are no user accounts.
 - **You're in control.** Clear your clipboard history, delete individual snippets, or use "Reset All Data" in Settings to remove everything PowerClick stores.
 
-Read the full privacy policy at [powerclick.kilicov.dev/privacy](https://powerclick.kilicov.dev/privacy?utm_source=github&utm_medium=docs).
+Read the full privacy policy at [getpowerclick.app/privacy](https://getpowerclick.app/privacy?utm_source=github&utm_medium=docs).
 
 Questions about privacy: [ata@kilicov.dev](mailto:ata@kilicov.dev).
