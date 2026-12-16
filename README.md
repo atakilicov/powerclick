@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="#requirements"><img src="https://img.shields.io/badge/macOS-13%2B-000000?logo=apple&logoColor=white" alt="macOS 13 or later"></a>
-  <a href="#languages"><img src="https://img.shields.io/badge/languages-23-0a84ff" alt="23 languages"></a>
+  <a href="#languages"><img src="https://img.shields.io/badge/languages-38-0a84ff" alt="38 languages"></a>
   <a href="#faq"><img src="https://img.shields.io/badge/price-one--time%20purchase-34c759" alt="One-time purchase"></a>
 </p>
 
@@ -26,9 +26,9 @@
   <a href="https://www.youtube.com/watch?v=p6TFxQTHtAo">Watch the 44-second demo on YouTube</a>
 </p>
 
-Finder on macOS can't convert a file, has no New File command and no Cut for files, and it hides Copy Path behind the Option key. PowerClick adds **Convert**, **Compress for sharing**, **Read QR & Barcodes**, **New File**, **Copy Path**, **Cut & Move** and **Batch Rename** to the Finder right-click menu, and **ShortClick**, a radial menu you open with a shortcut anywhere in macOS. It is sandboxed, makes no network connections, and is a one-time purchase on the Mac App Store.
+Finder has built-in Quick Actions for some conversions and a keyboard shortcut for moving files, but no universal New File command or all-in-one file conversion menu. PowerClick adds **Convert**, **Compress for sharing**, **Read QR & Barcodes**, **New File**, **Copy Path**, **Cut & Move** and **Batch Rename** to the Finder right-click menu, and **ShortClick**, a radial menu you open with a shortcut anywhere in macOS. It is sandboxed, makes no network connections, and is a one-time purchase on the Mac App Store.
 
-[Get PowerClick on the Mac App Store](https://apps.apple.com/app/id6762026455?mt=12) · [Website](https://powerclick.kilicov.dev/?utm_source=github&utm_medium=readme)
+[Get PowerClick on the Mac App Store](https://apps.apple.com/app/id6762026455?mt=12) · [Website](https://getpowerclick.app/?utm_source=github&utm_medium=readme)
 
 > This repository is PowerClick's home on GitHub: documentation, the changelog and the public issue tracker. PowerClick is not open source, and this repository contains no source code.
 
@@ -41,13 +41,13 @@ Right-click a file, choose Convert and pick a format. The new file appears next 
 - **Photos:** HEIC, PNG, WebP, AVIF, TIFF, GIF, BMP, PSD and camera RAW to JPEG, PNG, HEIC, AVIF, TIFF, GIF, BMP or WebP, keeping metadata and orientation. Any image to an ICO or ICNS app icon.
 - **Video:** MOV, MP4, M4V and AVI to MP4 (H.264 or HEVC) at 1080p or 720p, an animated GIF, or just the audio.
 - **Audio:** MP3, WAV, AIFF, FLAC, OGG, Opus and M4A to AAC, Apple Lossless, FLAC, WAV or Opus.
-- **Documents:** Word, RTF, OpenDocument, HTML and text into each other or into PDF. Markdown to PDF, HTML or Word. PDF to one image per page, or to text.
+- **Documents:** Word, RTF, OpenDocument, HTML and text into each other or into PDF. Markdown to PDF, HTML or Word. PDF to one image per page, plain text, or Markdown.
 
 Long jobs run in the background, with progress and Cancel in the menu bar.
 
 ### Compress for sharing
 
-Shrink videos, photos and PDFs to fit Discord (10 MB), email (25 MB), or to half their size. PowerClick works out the bitrate and resolution, and shows the size before and after.
+Shrink videos, photos and PDFs to fit Discord (20 MB), email (25 MB), or to half their size. PowerClick works out the bitrate and resolution, and shows the size before and after.
 
 ### QR codes
 
@@ -91,7 +91,7 @@ Open selected files and folders in VS Code or another supported code editor stra
 
 ### Cloud folders
 
-PowerClick works in iCloud Drive, Dropbox, Google Drive, OneDrive and Box folders. Grant access once and PowerClick remembers it. You can also add your Home folder, project folders and external locations, and manage folder access from the app at any time.
+In iCloud Drive, Dropbox, Google Drive, OneDrive and Box, macOS may hide third-party Finder extension menus. Starting with 2.5.1, right-click and choose **Services > PowerClick…** for file creation, conversion, compression, batch rename and the other supported file actions. You can also grant access to project folders and external locations.
 
 ### Snippets & clipboard history
 
@@ -122,10 +122,10 @@ Since version 2.2.0 you can choose Light, Dark or Auto (Auto follows macOS), one
 ## FAQ
 
 **Is PowerClick a subscription?**
-No. PowerClick is a one-time purchase on the Mac App Store; the App Store shows the price for your country. There is no subscription and there are no in-app purchases.
+No. PowerClick is a one-time purchase on the Mac App Store ($9.99 in the US as of December 16, 2026; check the storefront for local pricing). There is no subscription. Eligible students can request free access through the [student program](https://getpowerclick.app/students).
 
 **Does it work in iCloud Drive, Dropbox and other cloud folders?**
-Yes. PowerClick works in iCloud Drive, Dropbox, Google Drive, OneDrive and Box folders. Grant access once and PowerClick remembers it.
+Yes. For cloud folders where macOS hides the Finder extension menu, use **Services > PowerClick…** (version 2.5.1 or later).
 
 **Does PowerClick collect any data?**
 No. PowerClick is sandboxed, makes no network requests, and has no analytics or tracking. Files are converted, compressed, scanned and transcribed on your Mac and never uploaded. Your clipboard history, snippets and settings stay on your Mac. See [PRIVACY.md](PRIVACY.md).
@@ -139,6 +139,13 @@ No. PowerClick adds its own submenu to Finder's right-click menu. Every built-in
 **How do I get a refund?**
 Apple handles all Mac App Store purchases and refunds. You can request a refund at [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
+## Guides and comparisons
+
+- [Create a new file from Finder’s right-click menu](https://getpowerclick.app/new-file-from-right-click)
+- [Convert files locally from Finder](https://getpowerclick.app/convert-files-mac)
+- [Compare Finder right-click tools and their pricing](https://getpowerclick.app/compare)
+- [Using PowerClick in cloud folders](https://getpowerclick.app/finder-extension-cloud-folders)
+
 ## Support & feedback
 
 - Found a bug? [Open a bug report](https://github.com/atakilicov/powerclick/issues/new?template=bug_report.yml).
@@ -150,11 +157,11 @@ Apple handles all Mac App Store purchases and refunds. You can request a refund 
 
 ## Languages
 
-PowerClick is available in 23 languages: English, Spanish, German, French, Portuguese (Brazil), Portuguese (Portugal), Turkish, Dutch, Italian, Japanese, Korean, Russian, Simplified Chinese, Traditional Chinese, Polish, Czech, Ukrainian, Hungarian, Romanian, Greek, Swedish, Danish and Norwegian.
+Version 2.5.1 adds 15 localizations to the previous 23: Arabic, Bulgarian, Croatian, Finnish, Hebrew, Hindi, Icelandic, Indonesian, Latvian, Lithuanian, Malay, Serbian, Slovak, Thai and Vietnamese (38 localizations in the release notes).
 
 ## Changelog
 
-**2.5.0** is the biggest update yet: Convert, Compress for sharing, a QR toolkit with on-screen scanning, Translate and Transcribe, and ten new languages for 23 in total. It was released on 21 October 2026.
+**2.5.1** (November 30, 2026) adds the Services menu in cloud folders, PDF-to-Markdown conversion, a 20 MB Discord compression preset, per-file-type editor choices and more localizations. It also fixes document-to-PDF rendering and settings controls on older macOS releases. See the [official version history](https://apps.apple.com/us/app/powerclick-right-click-toolbox/id6762026455).
 
 See [CHANGELOG.md](CHANGELOG.md) for the full version history, or [Releases](https://github.com/atakilicov/powerclick/releases).
 
