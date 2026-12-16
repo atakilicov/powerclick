@@ -5,6 +5,9 @@
 **PowerClick doesn't appear in Finder's right-click menu.**
 The Finder extension has to be enabled once. Open **System Settings > Privacy & Security > Extensions > Finder Extensions** and make sure PowerClick is turned on. If it isn't listed, quit PowerClick from the menu bar, open it again, and check once more.
 
+**PowerClick doesn't appear in a synced cloud folder.**
+macOS can hide third-party Finder menu extensions in iCloud Drive, OneDrive, Dropbox, Google Drive and Box. With PowerClick 2.5.1 or later, right-click the file or folder and choose **Services > PowerClick…**. See the [cloud folder guide](https://getpowerclick.app/finder-extension-cloud-folders).
+
 **The menu bar icon shows an orange dot.**
 The extension is inactive. Choose "Refresh Status" in the menu bar popover. If the dot stays orange, check that the extension is still enabled in System Settings. macOS sometimes turns extensions off after a system update, and turning it back on fixes it.
 
