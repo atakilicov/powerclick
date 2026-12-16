@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=p6TFxQTHtAo">Watch the 44-second demo on YouTube</a>
+  <a href="https://www.youtube.com/watch?v=jcu8pt1UOds">Watch the demo on YouTube</a>
 </p>
 
 Finder has built-in Quick Actions for some conversions and a keyboard shortcut for moving files, but no universal New File command or all-in-one file conversion menu. PowerClick adds **Convert**, **Compress for sharing**, **Read QR & Barcodes**, **New File**, **Copy Path**, **Cut & Move** and **Batch Rename** to the Finder right-click menu, and **ShortClick**, a radial menu you open with a shortcut anywhere in macOS. It is sandboxed, makes no network connections, and is a one-time purchase on the Mac App Store.
@@ -143,8 +143,11 @@ Apple handles all Mac App Store purchases and refunds. You can request a refund 
 
 - [Create a new file from Finder’s right-click menu](https://getpowerclick.app/new-file-from-right-click)
 - [Convert files locally from Finder](https://getpowerclick.app/convert-files-mac)
+- [Compress a video for Discord on Mac](https://getpowerclick.app/compress-video-for-discord-mac)
+- [Windows to Mac: where your file habits went](https://getpowerclick.app/windows-to-mac)
 - [Compare Finder right-click tools and their pricing](https://getpowerclick.app/compare)
 - [Using PowerClick in cloud folders](https://getpowerclick.app/finder-extension-cloud-folders)
+- [Press kit: facts, icon and screenshots](https://getpowerclick.app/press)
 
 ## Support & feedback
 
