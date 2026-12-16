@@ -134,6 +134,7 @@ Source: [Mac App Store version history](https://apps.apple.com/us/app/powerclick
 
 - First release on the Mac App Store, with New File templates, clipboard history, a snippet library and Finder right-click tools.
 
+[2.5.1]: https://github.com/atakilicov/powerclick/releases/tag/v2.5.1
 [2.5.0]: https://github.com/atakilicov/powerclick/releases/tag/v2.5.0
 [2.2.0]: https://github.com/atakilicov/powerclick/releases/tag/v2.2.0
 [2.0.2]: https://github.com/atakilicov/powerclick/releases/tag/v2.0.2
