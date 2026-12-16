@@ -2,6 +2,27 @@
 
 All notable changes to PowerClick, newest first. Versions and dates follow the Mac App Store version history. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.5.1] - 2026-11-30
+
+### Added
+
+- PowerClick file actions in cloud folders through Finder's Services menu.
+- PDF-to-Markdown conversion.
+- Select which editors are shown for each supported file type.
+- Fifteen additional localizations; 38 in total in the release notes.
+
+### Changed
+
+- The Discord compression target is now 20 MB.
+- Help and Support are available from the menu bar and Settings.
+
+### Fixed
+
+- Settings controls, including Add Folder, on macOS 13 through 15.
+- Upside-down text in PDFs converted from documents.
+
+Source: [Mac App Store version history](https://apps.apple.com/us/app/powerclick-right-click-toolbox/id6762026455).
+
 ## [2.5.0] - 2026-10-21
 
 ### Added
